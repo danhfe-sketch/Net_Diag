@@ -54,13 +54,6 @@ The project relies on customtkinter for the graphical interface. Install it via 
 Bash
 pip install customtkinter
 🚀 Installation & Usage
-Clone the repository:
-
-Bash
-git clone https://github.com/yourusername/NetDiag.git
-cd NetDiag
-Run the application:
-For the best experience and to ensure all repair scripts execute correctly, it is highly recommended to run the terminal or IDE as an Administrator.
 
 Bash
 python NET_Diag.py
